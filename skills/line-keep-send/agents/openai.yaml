@@ -1,0 +1,4 @@
+interface:
+  display_name: "LINE Keep 筆記傳送"
+  short_description: "使用 Windows 版 LINE 傳送文字、圖片及檔案到個人 Keep 筆記並逐項核對"
+  default_prompt: "用 $line-keep-send 把這次指定的內容傳到我的 LINE Keep 筆記，並確認每一項的傳送結果。"

@@ -1,0 +1,6 @@
+interface:
+  display_name: 時光破格漫畫導演
+  short_description: 每日3:4破格漫畫×即時日期天氣×動態時段問候
+  default_prompt: 為我製作今日3:4直式多格漫畫問候圖，先查本地日期、時間與氣溫，依當地時段切換問候語及貼近成人日常的情境，全頁無寵物，背景亦無寵物，按當地單雙日切換漫畫語彙，分鏡格數根據劇情內容而定，保留五段式情緒節奏並檢查連戲。
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "行程宣傳圖｜實景融合導演"
+  short_description: "依真實行程生成無字主視覺與保真局部編修"
+  default_prompt: "根據這份行程生成 800×600px 無文案純底圖：以真實景點為主次、自然過渡、攝影景深，並檢查清晰度。"
+policy:
+  allow_implicit_invocation: true

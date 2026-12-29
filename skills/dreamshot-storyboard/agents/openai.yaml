@@ -1,0 +1,6 @@
+interface:
+  display_name: DreamShot 分鏡工作流程
+  short_description: 角色鎖定與連續分鏡提示詞
+  default_prompt: 使用 DreamShot 分鏡工作流程，根據這段劇情產生角色一致的 10 秒 9:16 分鏡腳本。
+policy:
+  allow_implicit_invocation: true
