@@ -1,0 +1,50 @@
+{
+  "usage": "僅供測試、說明本段對話的杜拜 V5 定稿，非即時售價或可售團位。新專案須另建資料。年份、桃園出發、起、不含小費均屬本案。",
+  "currency": "NT$",
+  "departure": "桃園",
+  "note": "不含小費",
+  "fps": 30,
+  "duration": 60,
+  "cards": [
+    {
+      "id": "AUH4BB7D",
+      "name": "小資風尚|解密阿聯酋杜拜阿布達比7日",
+      "source": "https://www.pwgotravel.com.tw/products/group/mold-new/AUH4BB7D",
+      "frames": [810, 1001],
+      "rows": [{"date": "2027-01-23", "price": 39900, "suffix": "起"}]
+    },
+    {
+      "id": "AUH4BH7D",
+      "name": "璀璨金沙|阿聯酋五國全覽奇蹟7日",
+      "source": "https://www.pwgotravel.com.tw/products/group/mold-new/AUH4BH7D",
+      "frames": [1001, 1170],
+      "rows": [{"date": "2027-01-27", "price": 49900, "suffix": "起"}]
+    },
+    {
+      "id": "AUH5CC7D",
+      "name": "羊羊得意|喜氣羊羊解密阿聯酋",
+      "source": "https://www.pwgotravel.com.tw/products/group/mold-detail/AUH5CC7D",
+      "frames": [1170, 1328],
+      "rows": [{"date": "2027-01-30", "price": 49900, "suffix": "起"}]
+    },
+    {
+      "id": "AUH5AH7D",
+      "name": "羊羊得意*金沙開春|阿聯酋賀歲杜拜阿布達比7日",
+      "source": "https://www.pwgotravel.com.tw/products/group/mold-new/AUH5AH7D",
+      "frames": [1328, 1609],
+      "rows": [
+        {"date": "2027-01-30", "price": 69900, "suffix": "起"},
+        {"date": "2027-02-06", "price": 75900, "suffix": "起"}
+      ]
+    }
+  ],
+  "case_notes": {
+    "hook": "別眨眼！杜拜要開燈囉！",
+    "story": "杜拜之框帶到新舊城，搭阿巴拉船、看香料市集，轉到阿布達比大清真寺水中倒影，衝沙後切入報價。",
+    "closing": "想跟誰一起去？把出發日期，私訊朋威旅遊！",
+    "price_layout": "保留團名原有的 | 與 *，刪除「每位成人·」全串與殘留分隔符。兩筆金沙開春同卡，約第 51 秒換行強調。01/30 兩團各念一次。依 V5 片序，不按金額或日期重新排序。",
+    "history": "V4 為容納完整口播，壓短衝沙說明，將四張價卡移至第 27 秒到第 53.63 秒。V5 改用使用者提供的 60 秒乾聲，36 句按原聲校正並重對字幕，影像串流沿用 V4。",
+    "footage": "33 段實拍。最後哈里發塔煙火作節慶氣氛示意，未承諾旅客見到。第 15 至 22.5 秒大清真寺片段的場地商業拍攝許可文件未附。",
+    "package": "主片、輕量版、團費摘錄、獨立乾聲、繁中 SRT、四張團費畫面、審片頁及 13 軌剪映工程。不是每個專案的固定數量。"
+  }
+}

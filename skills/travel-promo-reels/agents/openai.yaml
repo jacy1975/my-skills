@@ -1,0 +1,4 @@
+interface:
+  display_name: "精品旅遊短影音導演"
+  short_description: "把旅遊行程剪成直式實拍廣告，精準踩拍、完整報價並統一台灣女聲"
+  default_prompt: "請用 $travel-promo-reels 依我提供的行程、團費和素材製作 60 秒直式宣傳片，強化首尾重拍，完整念出每團名稱、日期與售價。"
