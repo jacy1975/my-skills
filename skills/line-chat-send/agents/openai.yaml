@@ -1,0 +1,4 @@
+interface:
+  display_name: "LINE 即時與定時傳送"
+  short_description: "傳送或轉傳 LINE 訊息與檔案到一個或多個聊天室，支援指定時間及週期"
+  default_prompt: "請用 $line-chat-send 按指定時間將這則訊息和附件傳到我指定的 LINE 聊天室，逐一核對結果。"
