@@ -1,0 +1,12 @@
+interface:
+  display_name: Jacy AI 音樂創作總監
+  short_description: 原創歌曲、歌詞、曲風、演唱與 Suno 全流程
+  brand_color: '#6E3BFF'
+  default_prompt: 使用 $jacy-ai-music-director，將我的概念製作成可直接貼入 Suno 的完整原創歌曲。
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

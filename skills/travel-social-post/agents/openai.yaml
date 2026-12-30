@@ -1,0 +1,12 @@
+interface:
+  display_name: 旅遊社群爆款文案
+  short_description: 讀取行程資料，產出繁體中文四平台旅遊貼文、精簡爆款版與 Reels 文案
+  default_prompt: 使用 $travel-social-post 讀取提供的行程網址或檔案，生成含行程名稱、已確認價格與日期及行程連結的 Facebook／Instagram
+    精簡爆款共用版。
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
