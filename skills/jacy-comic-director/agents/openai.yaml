@@ -1,0 +1,11 @@
+interface:
+  display_name: Jacy 寫實詼諧漫畫導演
+  short_description: 製作寫實詼諧破框漫畫，支援情境查核、局部編修、互動建議與排程自動學習
+  default_prompt: 使用 $jacy-comic-director 製作或編修寫實詼諧漫畫，適時提出建議；也可設定與執行排程自動學習。
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

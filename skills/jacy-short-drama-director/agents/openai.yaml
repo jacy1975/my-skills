@@ -1,0 +1,11 @@
+interface:
+  display_name: Jacy 短劇電影導演
+  short_description: 高潮開場、短劇改編、真人表演與跨鏡連戲，產出角色前置的多模型影片提示詞
+  default_prompt: 使用 $jacy-short-drama-director，把這段小說濃縮成 10 秒直式短劇，以高潮開場，修正用詞與連戲，再交付角色前置的純文字提示詞。
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

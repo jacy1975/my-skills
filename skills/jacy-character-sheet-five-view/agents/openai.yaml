@@ -1,0 +1,11 @@
+interface:
+  display_name: Jacy 角色設定圖與五視角校正
+  short_description: 依既定需求製作角色設定圖、校正五視角，嚴格保護素材與修改範圍，不自行重新設計
+  default_prompt: 請使用 $jacy-character-sheet-five-view，嚴格依照已設定的需求製作角色設定圖並檢查五視角；未經指示不可自行重新設計。
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

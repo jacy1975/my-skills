@@ -1,0 +1,11 @@
+interface:
+  display_name: 旅遊圖組・淺底連續融合
+  short_description: 從開篇路線圖與兩張景點檢視圖開始，確認後製作橫式連續圖組
+  default_prompt: 使用 $travel-story-gallery-light-fusion 的「淺底連續融合版」，依這份行程先做三張檢視圖，確認後再完成全套。
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
